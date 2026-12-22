@@ -1,6 +1,4 @@
-# ISSR SCREENING TEST SUBMISSION FOR TEAM-COMMUNICATION-PROJECT
 ## Team Communication Processing and Analysis in Human-Factors Simulated Environment
-**Organisation:** HumanAI Foundation <br>
 **Name:** Juanita Cathy  
 <img width="835" height="455" alt="Screenshot 2026-03-16 181651" src="https://github.com/user-attachments/assets/51180f75-88f9-4296-a46f-87044ea2c0d1" />
 
@@ -19,7 +17,7 @@ I also put together a **Research Report** independently before starting implemen
 
 ---
 
-## Task 1: Dataset Identification and Evaluation
+## Phase 1: Dataset Identification and Evaluation
 **File:** `TASK1-TeamCommunication_Data_Identification_Notebook.ipynb`
 
 ### What is done?
@@ -60,7 +58,7 @@ The **deciding factor** was the **synchronized array and headset pair from the s
 
 ---
 
-## Task 2: Audio Enhancement Algorithms and Method Evaluation
+## Phase 2: Audio Enhancement Algorithms and Method Evaluation
 **File:**`TASL2_Audio_Enhancement_Methods_and_Evaluations.ipynb`
 
 ### What is done?
@@ -130,7 +128,7 @@ Running the 'Load Audio' cell auto downloads the audio data used or the AMI Link
 
 ## Full Project Pipeline
 
-Based on Task 2 evaluation, the confirmed pipeline is:
+Based on phase 2 evaluation, the confirmed pipeline is:
 ```
 Raw Array Audio
       ↓
