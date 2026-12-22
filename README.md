@@ -120,9 +120,6 @@ CQI = 0.50 × SQUIM + 0.30 × STOI + 0.20 × WER
 pip install librosa pystoi openai-whisper jiwer scipy numpy matplotlib pandas
 pip install torch torchaudio
 ```
-
-### Audio files:
-Running the 'Load Audio' cell auto downloads the audio data used or the AMI Link has.
 ---
 
 ## Full Project Pipeline
