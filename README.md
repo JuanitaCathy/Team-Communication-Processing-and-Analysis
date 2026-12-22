@@ -11,9 +11,6 @@ I approached both notebooks in a research prototype style. I wanted the work to 
 
 I also put together a **Research Report** independently before starting implementation: it documents my method comparisons, architecture decisions, and pipeline reasoning. It's not a proposal, just technical groundwork I did for my own reference. I've included it since it might be useful context.
 
-## Quick DEMO (audio visualizations only):
-[https://team-communication-audio-visualization.streamlit.app/](https://team-communication-audio-visualization.streamlit.app/)
-
 ---
 
 ## Phase 1: Dataset Identification and Evaluation
@@ -104,6 +101,10 @@ CQI = 0.50 × SQUIM + 0.30 × STOI + 0.20 × WER
 |---|---|
 | `input_audio.wav` | Raw far-field array mic — ES2008a |
 | `output_audio.wav` | Multi-band Wiener output — best CQI (+0.3562) |
+
+---
+## Quick DEMO (audio visualizations only):
+[https://team-communication-audio-visualization.streamlit.app/](https://team-communication-audio-visualization.streamlit.app/)
 
 ---
 
